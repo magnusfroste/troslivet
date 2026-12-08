@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Troslivet – hur Sverige tror, då och nu</title>
+<meta name="description" content="Vem tillhör Svenska kyrkan i dag, och hur var det förr? Om religioner, livsåskådningar och religionsfrihet – religionskunskap åk 4–6.">
+<meta property="og:title" content="Troslivet – hur Sverige tror, då och nu">
+<meta property="og:description" content="Svenska kyrkan från 95 procent till hälften, stat och kyrka skilda 2000, religion och livsåskådning – religionskunskap åk 4–6.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://troslivet.shipholm.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://troslivet.shipholm.dev/">
+<meta name="skolappar:kotten" content="top-left">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-08">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--papper:#f7f2e6;--text:#26302a;--accent:#3f7a4a;--mork:#22452b;--ljus:#cfe2c9;--stjarna:#e8b53a;--fel:#c0392b;--kort:#fffdf7;--kol:#2f3436;}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hud" id="hud">
+  <div class="hud-rad">
+    <span class="hud-niva" id="hudniva" role="status">Nivå 1</span>
+    <span class="hud-upg" id="hudupg" role="status">1/5</span>
+    <span class="hud-stjarnor" id="hudstjarnor" role="status">0 ★</span>
+    <button class="hud-knapp" id="ljudknapp" aria-label="Stäng av ljud">🔊</button>
+  </div>
+</header>
+
+<main id="spela" hidden>
+  <p class="fragrad" id="fragrad">Vilken är den största religiösa gemenskapen i Sverige i dag?</p>
+
+  <div class="scen" id="scen" role="img" aria-label="Bild till frågan"></div>
+
+  <div class="svar" id="svar" role="group" aria-label="Svarskort"></div>
+
+  <p class="forklaring" id="forklaring" role="status" hidden></p>
+</main>
+
+<div id="startskarm" class="skarm">
+  <div class="start-lada">
+    <h1>Troslivet</h1>
+    <p class="underrubrik">Nästan alla var med i Svenska kyrkan för femtio år sedan. I dag är det ungefär hälften. Vad hände?</p>
+    <button class="play" aria-label="Börja spela">Börja</button>
+    <details class="vuxen">
+      <summary>För dig som är vuxen</summary>
+      <p>Troslivet handlar om religionernas plats i Sverige i dag och hur den har förändrats. Nivå 1: vilka trosgemenskaper finns här och hur stora är de (Svenska kyrkan, frikyrkor, moskéer, synagogor, och den stora gruppen utan religion). Nivå 2: då och nu – medlemskapet i Svenska kyrkan från 95,2 procent 1972 till 52,1 procent 2023, skilsmässan mellan stat och kyrka år 2000, religionsfriheten 1951 och invandringens betydelse. Nivå 3: begreppen religion och livsåskådning, skillnaden mellan att tillhöra och att tro, ateism, humanism och vad sekulär betyder.</p>
+      <p><strong>Religionskunskap åk 4–6.</strong> Det som tränas är att känna till människors religiösa och livsåskådningsmässiga tillhörighet i Sverige i dag, hur den förändrats över tid, och att skilja på religion och livsåskådning – inte att lära sig troslära.</p>
+      <p class="lgr22">Kursplan, religionskunskap åk 4–6: ”Människors religiösa och livsåskådningsmässiga tillhörighet i Sverige i dag samt hur detta har förändrats över tid.”</p>
+      <p class="lgr22">Kursplan, religionskunskap åk 4–6: ”Begreppen religion och livsåskådning samt några livsåskådningar som inte har en gud.”</p>
+      <p>Siffrorna kommer från Svenska kyrkans egen medlemsstatistik 1972–2023. 15 uppgifter i tre nivåer. Ett fel kostar ingen stjärna; efter två fel pulserar rätt svar. Röst: OmniVoice · CC BY-NC. Inga uppgifter sparas.</p>
+      <p class="version">Version 1 · uppdaterad 2026-12-08</p>
+    </details>
+  </div>
+</div>
+
+<div id="nivaklar" class="skarm" hidden>
+  <div class="start-lada">
+    <h2 id="niva-titel">Nivån är klar!</h2>
+    <p class="underrubrik" id="niva-stjarnor">5 uppgifter gjorda · 5 stjärnor</p>
+    <button class="play" id="niva-vidare">Nästa nivå</button>
+  </div>
+</div>
+
+<div id="slutskarm" class="skarm" hidden>
+  <div class="start-lada">
+    <h2>Alla nivåer är klara!</h2>
+    <p class="underrubrik" id="slut-rad">Du vet hur Sverige tror, då och nu.</p>
+    <p class="slutstjarnor" id="slut-stjarnor">★ 15 av 15</p>
+    <button class="play" id="spela-igen">Spela igen</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
