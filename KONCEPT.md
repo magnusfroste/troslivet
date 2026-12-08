@@ -16,8 +16,8 @@ pulserar rätt kort och förklaringen visas. Stjärna bara vid rätt på första
 med i Svenska kyrkan förr, men nu är det bara hälften?"
 
 **Lgr22 (RE åk 4–6):**
-- RE.4-6.2.3 – "Människors religiösa och livsåskådningsmässiga tillhörighet i Sverige i dag samt hur detta har förändrats över tid."
-- RE.4-6.1.6 – "Begreppen religion och livsåskådning samt några livsåskådningar som inte har en gud."
+- RE.4-6.2.3 – "Människors religiösa och livsåskådningsmässiga tillhörigheter i Sverige i dag samt hur detta har förändrats över tid."
+- RE.4-6.1.6 – "Begreppen religion och livsåskådning."
 
 **Fakta och källor:** Svenska kyrkans medlemsstatistik 1972–2025 (95,2 % 1972; 82,9 % 2000;
 52,1 % 2023), skilsmässan stat–kyrka 1 januari 2000, religionsfriheten 1951 (regeringsformen 1974),
