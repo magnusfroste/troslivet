@@ -270,6 +270,7 @@
     hudstjarnor.textContent = S.stjarnor + " ★";
     fragrad.textContent = u.fraga;
     forklaring.hidden = true; forklaring.textContent = "";
+    $("nastarad").hidden = true;
     svar.innerHTML = "";
     rita(u);
     blanda(u.alt.length).forEach(function (i) {
@@ -296,13 +297,19 @@
       markera(i, "ratt");
       forklaring.textContent = u.forklaring; forklaring.hidden = false;
       prata(D.RATT + " " + u.forklaring);
-      S.timer = setTimeout(function () { S.timer = null; nasta(); }, 4600);
+      visaNasta();
     } else {
       S.fel++;
       markera(i, "fel");
       if (S.fel === 1) prata(D.FEL1);
       else { markera(u.r, "puls"); prata(D.FEL2); skicka("hint"); }
     }
+  }
+
+  /* Nästa: rösten får läsa klart förklaringen tills eleven trycker. Ingen klocka går vidare. */
+  function visaNasta() {
+    $("nastarad").hidden = false;
+    $("nasta").scrollIntoView({ block: "nearest" });
   }
 
   function nasta() {
@@ -353,6 +360,7 @@
 
   document.querySelector("#startskarm .play").addEventListener("click", starta);
   $("spela-igen").addEventListener("click", function () { $("slutskarm").hidden = true; starta(); });
+  $("nasta").addEventListener("click", nasta);
 
   ljudknapp.addEventListener("click", function () {
     S.ljud = !S.ljud;
